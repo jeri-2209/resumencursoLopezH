@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Análisis de Datos | Diego Quiroz</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="hero" id="inicio">
+<nav class="nav container"><a class="brand" href="#inicio">AD<span>✿</span></a>
+<button id="menuToggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<div class="nav-links" id="navLinks"><a href="#u1">Python</a><a href="#u2">Datos</a><a href="#u3">Visualización</a><a href="#u4">Dashboards</a></div></nav>
+<div class="container hero-content"><p class="eyebrow">UNIVERSIDAD TECNOLÓGICA DEL PERÚ · ANÁLISIS DE DATOS</p>
+<h1>Datos que cuentan<br><span>historias.</span></h1>
+<p class="hero-copy">Un recorrido visual por los conocimientos y herramientas desarrollados durante el curso.</p>
+<p class="student">Presentado por: Diego Alexis Quiroz Anco</p></div></header>
+<main class="container">
+<section class="section"><p class="eyebrow">EL CAMINO DEL ANÁLISIS</p><h2>Cuatro etapas conectadas</h2>
+<div class="process"><article><b>01</b><h3>Programar</h3><p>Python y notebooks</p></article><article><b>02</b><h3>Preparar</h3><p>NumPy y Pandas</p></article><article><b>03</b><h3>Visualizar</h3><p>Matplotlib y Seaborn</p></article><article><b>04</b><h3>Comunicar</h3><p>Looker Studio</p></article></div></section>
+<section class="unit" id="u1"><p class="unit-number">UNIDAD 01 · SEMANAS 1–4</p><h2>Fundamentos de Python</h2>
+<p>Se conocieron Google Colab y Jupyter como entornos para crear y ejecutar notebooks. Se trabajó con variables, tipos de datos, operadores, entrada y salida de información. También se practicaron estructuras condicionales (<code>if</code>, <code>elif</code>, <code>else</code>), bucles (<code>for</code>, <code>while</code>) y funciones.</p>
+<div class="tags"><span>Python</span><span>Google Colab</span><span>Jupyter</span><span>Condicionales</span><span>Bucles</span><span>Funciones</span></div>
+<pre><code>nota = 16
+if nota >= 13:
+    print("Aprobado")
+else:
+    print("Desaprobado")</code></pre>
+<p class="application"><b>Aplicación:</b> automatizar cálculos, clasificar resultados y validar condiciones en ejercicios prácticos.</p></section>
+<section class="unit" id="u2"><p class="unit-number">UNIDAD 02 · SEMANAS 5–8</p><h2>Manipulación y preparación de datos</h2>
+<p>NumPy permite trabajar con arreglos numéricos y realizar operaciones. Pandas organiza la información en Series y DataFrames. Se practicó la lectura y exportación de archivos CSV y Excel, la limpieza de valores faltantes y duplicados, el filtrado, la agrupación y la creación de columnas.</p>
+<div class="tags"><span>NumPy</span><span>Pandas</span><span>CSV / Excel</span><span>Limpieza</span><span>Filtrado</span><span>Agregación</span></div>
+<pre><code>import pandas as pd
+datos = pd.read_excel("ventas.xlsx")
+datos = datos.drop_duplicates()
+resumen = datos.groupby("categoria")["total"].sum()</code></pre>
+<p class="application"><b>Aplicación:</b> ordenar registros de ventas, compras o inventarios antes de elaborar reportes e indicadores.</p></section>
+<section class="unit" id="u3"><p class="unit-number">UNIDAD 03 · SEMANAS 9–12</p><h2>Visualización de datos con Python</h2>
+<p>Matplotlib se utilizó para crear y personalizar gráficos. Seaborn complementa el análisis con visualizaciones estadísticas. Se revisaron títulos, escalas, colores, etiquetas, leyendas y diagramas de caja. La sesión integradora incluyó un informe de indicadores de Sudamérica para 2020–2024.</p>
+<div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Gráficos</span><span>Boxplot</span><span>Indicadores</span></div>
+<pre><code>import matplotlib.pyplot as plt
+meses = ["Ene", "Feb", "Mar"]
+ventas = [1200, 1500, 1350]
+plt.bar(meses, ventas)
+plt.title("Ventas por mes")
+plt.show()</code></pre>
+<p class="application"><b>Aplicación:</b> comparar importes, observar tendencias y presentar indicadores de manera comprensible.</p></section>
+<section class="unit" id="u4"><p class="unit-number">UNIDAD 04 · SEMANAS 13–17</p><h2>Google Looker Studio y dashboards</h2>
+<p>Se revisó el entorno de Looker Studio, la configuración de fuentes de datos, la transformación y combinación de información y la creación de dashboards. También se trabajó con filtros y controles interactivos para segmentar y personalizar los reportes.</p>
+<div class="tags"><span>Looker Studio</span><span>Fuentes de datos</span><span>Dashboards</span><span>Filtros</span><span>Controles</span></div>
+<p class="application"><b>Aplicación:</b> diseñar un tablero contable con ventas por mes, categoría e importe, y permitir consultas mediante filtros.</p></section>
+<section class="section conclusion"><p class="eyebrow">REFLEXIÓN FINAL</p><h2>Lo que me llevo del curso</h2>
+<p>Comprendí que analizar datos requiere obtener información, revisarla, limpiarla, transformarla, analizarla y comunicar resultados. Python, NumPy y Pandas ayudan a trabajar con los datos; Matplotlib y Seaborn permiten visualizarlos; y Looker Studio facilita presentarlos en dashboards. Como estudiante de Contabilidad, puedo aplicar estos conocimientos a ventas, compras, gastos, inventarios e indicadores financieros. Una buena decisión necesita datos confiables y una interpretación responsable.</p></section>
+</main><footer><div class="container">Diego Alexis Quiroz Anco · UTP · Análisis de Datos</div></footer>
+</body></html>
